@@ -1,0 +1,72 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@500&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital@1&display=swap');
+
+.container{
+    width: 650px;
+    margin: auto;
+    margin-top: 150px;
+    background: white;
+    color: #262626;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    border-radius: 10px;
+    padding:40px 50px ;
+}
+
+.container hr{
+    height: 3px;
+    border: none;
+    background: #707070;
+}
+
+.container h2{
+    font-size: 40px;
+    font-weight: 500;
+    font-family: "Barlow", sans-serif;
+}
+
+.container ul li{
+    display: flex;
+    align-items: center;
+    height: 70px;
+    padding-left: 15px;
+    border: 1px solid #686868;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: 400;
+    cursor: pointer;
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+.container button{
+    margin: auto;
+    width: 200px;
+    height: 45px;
+    background-color: #553F9a;
+    color: #fff;
+    font-weight: 500;
+    font-size: 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: "Barlow", sans-serif;
+}
+
+.index{
+    margin: auto;
+    font-size: 19px;
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+.container .correct{
+    background: #12bc78df;
+    border-color: #00d397;
+}
+
+.container .incorrect{
+    background: #e72525;
+    border-color: #c52a2a;
+}
